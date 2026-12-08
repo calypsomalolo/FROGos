@@ -1,2 +1,0 @@
-# FROGos
-Exported from Taskade
